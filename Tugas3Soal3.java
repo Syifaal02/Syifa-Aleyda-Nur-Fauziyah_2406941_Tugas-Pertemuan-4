@@ -19,7 +19,7 @@ public class Tugas3Soal3 {
             System.out.print("Nilai dari 0! = 1");
         }
         else{
-            int faktor = 0;
+            int faktor = 1;
             System.out.print(n + "!=");
 
             for (int i = n; i >= 1; i--) {
@@ -37,3 +37,4 @@ public class Tugas3Soal3 {
         myobj3.close();
     }
 }
+
